@@ -1,0 +1,106 @@
+.cart-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.cart-item {
+    background-color: var(--color-white);
+    border: 2px solid rgba(112, 56, 17, 0.15);
+    border-radius: 2rem;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.cart-item-info {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.cart-item-preview {
+    font-size: 2.5rem;
+    width: 70px;
+    height: 70px;
+    background-color: var(--color-cream);
+    border-radius: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-item-details h4 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.15rem;
+}
+
+.cart-item-details p {
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+.cart-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.qty-counter {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.trash-btn {
+    background: none;
+    border: none;
+    color: #EF4444;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.cart-summary {
+    background-color: var(--color-cream);
+    border: 2px solid rgba(112, 56, 17, 0.2);
+    border-radius: 2rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1rem;
+    border-bottom: 1px dashed rgba(112, 56, 17, 0.2);
+    padding-bottom: 0.75rem;
+}
+
+.summary-row:last-of-type {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+@media (max-width: 992px) {
+    .cart-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+}

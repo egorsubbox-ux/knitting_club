@@ -1,0 +1,32 @@
+.auth-container {
+    padding: 6rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.auth-card {
+    background-color: var(--color-cream);
+    border: 2px solid rgba(112, 56, 17, 0.25);
+    border-radius: 2.5rem;
+    padding: 3rem;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.auth-card h3 {
+    font-family: var(--font-display);
+    font-weight: bold;
+    font-size: 1.75rem;
+    margin-bottom: 2.5rem;
+    color: var(--color-wood);
+}
+
+.auth-btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
